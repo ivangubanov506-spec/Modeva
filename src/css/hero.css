@@ -1,0 +1,79 @@
+.hero {
+    height: 1000px;
+    background: url(../img/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hero_left {
+    padding-top: 192px;
+    padding-bottom: 44px;
+}
+.hero_right {
+    float: right;
+}
+.hero_content {
+    display: flex;
+    gap: 16px;
+    width: 442px;
+    height: 200px;
+    background-color: #fff;
+    margin: 23px 0;
+}
+.hero_content-inner {
+    padding: 16px 0 16px 16px;
+}
+.hero_title {
+   font-size: 16px;
+   font-weight: 400;
+   color: #fff;
+   text-transform: uppercase;
+   line-height: 160%;
+}
+.hero_subtitle {
+    font-size: 76px;
+    font-weight: 500;
+    color: #fff;
+    line-height: 130%;
+    text-transform: uppercase;
+
+}
+.hero_name {
+    font-size: 28px;
+    font-weight: 400;
+    font-family: "Playfair Display", serif;
+    color: #3E3E3E;
+    line-height: 36px;
+
+}
+.hero_subname {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+    color: #757575;
+    padding: 16px 0 44px 0;
+
+}
+.hero_shop {
+    font-size: 14px;
+    font-weight: 400;
+    color: #3E3E3E;
+    letter-spacing: 3px;
+
+}
+.hero_scroll {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 401px;
+
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 140%;
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 10%;
+}

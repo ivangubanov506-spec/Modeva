@@ -1,0 +1,41 @@
+.slider {
+    padding: 64px 0;
+}
+.slider_inner {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+.slider_img {
+    padding-top: 32px;
+}
+.slider_item {
+    position: relative;
+}
+.slider_name {
+    font-size: 48px;
+    font-weight: 500;
+    color: #fff;
+    text-transform: uppercase;
+    line-height: 130%;
+    font-family: "Playfair Display", serif;
+
+}
+.slider_position {
+    position: absolute;
+    top: 17%;
+    left: 3%;
+    z-index: 1;
+}
+.slider_position-2 {
+    position: absolute;
+    top: 65%;
+    left: 3%;
+    z-index: 1;
+}
+.slider_position-3 {
+    position: absolute;
+    top: 45%;
+    left: 3%;
+    z-index: 1;
+}

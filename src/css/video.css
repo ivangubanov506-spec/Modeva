@@ -1,0 +1,11 @@
+.video {
+    padding-top: 64px;
+    margin-bottom: 150px;
+    position: relative;
+}
+.video_play {
+    position: absolute;
+    top: 50%;
+    left: 45%;
+    z-index: 1;
+}

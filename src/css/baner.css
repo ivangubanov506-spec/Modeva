@@ -1,0 +1,24 @@
+.baner {
+    min-height: 40px;
+    background-color: #8B4513;
+}
+.baner_inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 0;
+}
+.baner_img {
+    cursor: pointer;
+    position: absolute;
+    right: 16px;
+    z-index: 1;
+}
+.baner_title {
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+}
+.baner_weight {
+    font-weight: 800;
+}

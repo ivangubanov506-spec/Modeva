@@ -1,0 +1,68 @@
+.header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.header_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 48px;
+}
+.header_logo {
+    font-size: 48px;
+    font-weight: 500;
+    color: #fff;
+    text-transform: uppercase;
+    line-height: 130%;
+
+}
+.header_color {
+    color: #8B4513;
+}
+.header_nav {
+    position: relative;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+.header_nav_link {
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+    text-decoration: none;
+}
+.header_nav_right {
+    padding-right: 32px;
+}
+.header_nav_icon {
+    position: absolute;
+    top: 6px;
+    right: 268px;
+    z-index: 1;
+}
+.header_form {
+    position: relative;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+.header_input {
+    width: 214px;
+    padding: 8px 8px 8px 32px;
+    outline: none;
+    border: none;
+}
+.header_search {
+    position: absolute;
+    right: 267px;
+    bottom: 11px;
+    z-index: 2;
+}
+.header_icons {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}

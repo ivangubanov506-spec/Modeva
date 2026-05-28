@@ -1,0 +1,57 @@
+.footer {
+    background-color: #8B4513;
+    min-height: 519px;
+    position: relative;
+}
+.footer_inner {
+    display: flex;
+    gap: 96px;
+    align-items: center;
+    padding-top: 232px;
+}
+.footer_logo {
+    font-size: 48px;
+    font-weight: 500;
+    font-family: "Playfair Display", serif;
+    color: #fff;
+    line-height: 130%;
+    text-transform: uppercase;
+    padding-bottom: 8px;
+}
+.footer_link {
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 400;
+    color: #fff;
+    line-height: 130%;
+    padding-bottom: 8px;
+
+    &:hover {
+        text-decoration: underline;
+    }
+    
+}
+.footer_right {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 84px;
+}
+.footer_name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 135%;
+
+    padding-bottom: 12px;
+}
+.footer_end {
+    text-align: center;
+    padding-top: 36px;
+}
+.footer_title {
+    font-size: 12px;
+    font-weight: 300;
+    color: #FFFFFF;
+    line-height: 135%;
+    padding-bottom: 4px;
+}
