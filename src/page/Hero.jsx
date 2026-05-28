@@ -1,5 +1,4 @@
 import img from "../img/hero-img.png"
-import scroll from "../img/scroll.svg"
 function Hero () {
     return (
        <div className="hero">
@@ -14,14 +13,14 @@ function Hero () {
                     <div className="hero_content-inner">
                         <h2 className="hero_name">Product Name in Here</h2>
                         <h3 className="hero_subname">IDR 300.000</h3>
-                        <a href="#shop" className="hero_shop">SHOP NOW</a>
+                        <a href="/shop" className="hero_shop">SHOP NOW</a>
                     </div>
                 </div>
                 <div className="hero_content">
                     <div className="hero_content-inner">
                         <h2 className="hero_name">Product Name in Here</h2>
                         <h3 className="hero_subname">IDR 300.000</h3>
-                        <a href="#shop" className="hero_shop">SHOP NOW</a>
+                        <a href="/shop" className="hero_shop">SHOP NOW</a>
                     </div>
                      <img src={img} alt="" className="hero_img" />
                 </div>

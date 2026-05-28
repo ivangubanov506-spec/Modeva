@@ -10,10 +10,10 @@ function Header () {
                     <h1 className="header_logo"><b className="header_color">M</b>odeva</h1>
                    <ul>
                     <nav className="header_nav">
-                        <li><a href="#" className="header_nav_link header_nav_right">Catalog</a><img className="header_nav_icon" src={arrow} alt="arrow_bottom" /></li>
-                        <li><a href="#" className="header_nav_link">Sale</a></li>
-                        <li><a href="#" className="header_nav_link">New Arrival</a></li>
-                        <li><a href="#" className="header_nav_link">About</a></li>
+                        <li><a href="/" className="header_nav_link header_nav_right">Catalog</a><img className="header_nav_icon" src={arrow} alt="arrow_bottom" /></li>
+                        <li><a href="/" className="header_nav_link">Sale</a></li>
+                        <li><a href="/" className="header_nav_link">New Arrival</a></li>
+                        <li><a href="/" className="header_nav_link">About</a></li>
                     </nav>
                    </ul>
                     <form className="header_form">

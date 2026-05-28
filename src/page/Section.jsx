@@ -52,7 +52,7 @@ function Section () {
                     </div>
                 </header>
                 <div className="section_footer">
-                    <a className="section_btn" href="#SEE MORE">SEE MORE   <img className="section_icon" src={aroow} alt="aroow" /></a>
+                    <a className="section_btn" href="/SEE MORE">SEE MORE   <img className="section_icon" src={aroow} alt="aroow" /></a>
                 </div>
             </div>
         </section>
